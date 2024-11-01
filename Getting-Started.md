@@ -44,4 +44,7 @@ Before setting up the project, make sure you have the following installed:
    ```sh
    npm run seed-db
    ```
-
+6. Run server
+   ```sh
+   npm run dev
+   ```
