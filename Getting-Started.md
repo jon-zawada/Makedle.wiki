@@ -13,31 +13,25 @@ Welcome to the **[Makedle]**! This guide will help you set up and run the projec
 
 ---
 
-## Prerequisites
+### Installation
 
-Before setting up the project, make sure you have the following installed:
+_Below is an example of how you can instruct your audience on installing and setting up your app. This template doesn't rely on any external dependencies or services._
 
-- [Node.js](https://nodejs.org/en/download/package-manager) (v18.14.2 or higher )
-- [PostgreSQL](https://www.postgresql.org/download/) (v14.0.0 or higher)
-
-## Installation and setup
-
-1. **Clone the Repository**
-
-   ```bash
-   git clone https://github.com/yourusername/your-repo-name.git
-
-2. **Server setup**
-* Change directory into the server
- ```bash
-  cd server
- ```bash
-  npm install
-* Copy the contents of the .env.example file into a new .env file and update it with the correct values
-* seed your database
-  ```bash
-  npm run seed-db
-* start server
-  ```npm run dev
-
-
+1. Get a free API Key at [https://example.com](https://example.com)
+2. Clone the repo
+   ```sh
+   git clone https://github.com/github_username/repo_name.git
+   ```
+3. Install NPM packages
+   ```sh
+   npm install
+   ```
+4. Enter your API in `config.js`
+   ```js
+   const API_KEY = 'ENTER YOUR API';
+   ```
+5. Change git remote url to avoid accidental pushes to base project
+   ```sh
+   git remote set-url origin github_username/repo_name
+   git remote -v # confirm the changes
+   ```
