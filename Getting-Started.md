@@ -13,6 +13,16 @@ Welcome to the **[Makedle]**! This guide will help you set up and run the projec
 
 ---
 
+## Prerequisites
+
+Before setting up the project, make sure you have the following installed:
+
+- **Node.js**: v14.0.0 or higher  
+  [Install Node.js](https://nodejs.org/en/download/package-manager) (recommended: v18.14.2 or later)
+
+- **PostgreSQL**: v14.0 or higher  
+  [Install PostgreSQL](https://www.postgresql.org/download/)
+
 ### Installation
 
 1. Clone the repo
