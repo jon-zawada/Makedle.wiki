@@ -8,7 +8,6 @@ Welcome to the **[Makedle]**! This guide will help you set up and run the projec
 2. [Installation](#installation)
 3. [Running the Application](#running-the-application)
 4. [Testing](#testing)
-5. [Deployment](#deployment)
 
 ---
 
@@ -50,3 +49,5 @@ Before setting up the project, make sure you have the following installed:
    ```sh
    npm run dev
    ```
+## Testing
+
