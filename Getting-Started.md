@@ -30,3 +30,8 @@ Welcome to the **[Makedle]**! This guide will help you set up and run the projec
    ```sh
    cp .env.example .env
    ```
+5. Create database
+   ```sh
+   npm run seed-db
+   ```
+
