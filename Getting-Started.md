@@ -46,7 +46,7 @@ Before setting up the project, make sure you have the following installed:
 
 ## Running the Application
 
-6. Run server
+1. Run server
    ```sh
    npm run dev
    ```
