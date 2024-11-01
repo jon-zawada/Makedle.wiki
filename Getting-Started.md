@@ -29,9 +29,9 @@ Before setting up the project, make sure you have the following installed:
 
 2. **Server setup**
 * Change directory into the server
-* ```bash
+ ```bash
   cd server
-* ```bash
+ ```bash
   npm install
 * Copy the contents of the .env.example file into a new .env file and update it with the correct values
 * seed your database
