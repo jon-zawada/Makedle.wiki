@@ -13,7 +13,7 @@ Welcome to **Makedle**! This guide will help you set up and run the project on y
 
 Before setting up the project, make sure you have the following installed:
 
-- **Node.js**: v14.0.0 or higher  
+- **Node.js**: v18.14.2 or higher  
   [Install Node.js](https://nodejs.org/en/download/package-manager) (recommended: v18.14.2 or later)
 
 - **PostgreSQL**: v14.0 or higher  
