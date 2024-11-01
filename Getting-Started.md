@@ -21,7 +21,7 @@ Before setting up the project, make sure you have the following installed:
 - **PostgreSQL**: v14.0 or higher  
   [Install PostgreSQL](https://www.postgresql.org/download/)
 
-Mac recommendation install via Homebrew
+- Mac recommendation install via Homebrew
   ```sh
   brew install postgresql
   ```
