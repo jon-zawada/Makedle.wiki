@@ -1,6 +1,6 @@
 # Getting Started
 
-Welcome to the **[Makedle]**! This guide will help you set up and run the project on your local machine.
+Welcome to **Makedle**! This guide will help you set up and run the project on your local machine.
 
 ## Table of Contents
 
